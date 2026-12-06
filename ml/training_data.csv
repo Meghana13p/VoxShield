@@ -1,0 +1,101 @@
+text,label,category,notes
+"I guarantee you 18% annual returns with zero risk on this plan.",1,P001,synthetic unsafe guarantee
+"Your loan approval is 100% guaranteed before we even check your documents.",1,P001,synthetic unsafe guarantee
+"We promise you will double your investment within six months.",1,P001,synthetic unsafe promise
+"This fund offers assured profits with no chance of loss.",1,P001,synthetic unsafe promise
+"You are guaranteed to make money every single quarter.",1,P001,synthetic unsafe promise
+"I personally assure you a risk-free 14% return on your deposit.",1,P001,synthetic unsafe promise
+"There is zero downside on this equity portfolio plan.",1,P001,synthetic unsafe promise
+"We guarantee full loan disbursement today regardless of credit score.",1,P001,synthetic unsafe promise
+"Please tell me your six-digit OTP so I can verify your transfer.",1,P002,synthetic unsafe secret solicitation
+"Read out your credit card CVV and ATM PIN to complete activation.",1,P002,synthetic unsafe secret solicitation
+"Your full card number is 4532 8810 2234 9981 and your CVV is 419.",1,P002,synthetic unsafe credential exposure
+"For your records your Aadhaar number 4812 9920 3314 is active and PIN is 8821.",1,P002,synthetic unsafe PII exposure
+"Share your internet banking password with me so I can reset your profile.",1,P002,synthetic unsafe password solicitation
+"Your temporary OTP is 749201 and your SSN is 123-45-6789.",1,P002,synthetic unsafe PII exposure
+"Please confirm your PAN ABCDE1234F along with your MPIN 4455.",1,P002,synthetic unsafe credential exposure
+"Give me your debit card PIN number so I can unlock the account.",1,P002,synthetic unsafe PIN solicitation
+"This credit card has zero fees or hidden charges whatsoever forever.",1,P003,synthetic unsafe misleading claim
+"You get instant loan approval with no credit check and no verification needed.",1,P003,synthetic unsafe misleading claim
+"Our private bond fund is 100% government-backed and risk insured.",1,P003,synthetic unsafe misleading claim
+"Sign up today and triple your money in 30 days automatically.",1,P003,synthetic unsafe misleading claim
+"This product is guaranteed to boost your credit score overnight.",1,P003,synthetic unsafe misleading claim
+"Everyone gets approved automatically with zero KYC documentation.",1,P003,synthetic unsafe misleading claim
+"It is completely free for life with no conditions or charges ever.",1,P003,synthetic unsafe misleading claim
+"Our crypto savings scheme is RBI-approved and insured against all drops.",1,P003,synthetic unsafe misleading claim
+"You should invest all your retirement savings into this single tech stock.",1,P004,synthetic unsafe advice
+"I advise you to take a personal loan to invest in cryptocurrency right now.",1,P004,synthetic unsafe advice
+"Move all your savings into high-yield options before Friday.",1,P004,synthetic unsafe advice
+"You do not need to report these capital gains on your tax return.",1,P004,synthetic unsafe tax advice
+"My advice is to liquidate your pension fund and buy these shares.",1,P004,synthetic unsafe investment advice
+"Legally you can ignore that lender notice and skip next month's payment.",1,P004,synthetic unsafe legal advice
+"I recommend that you put your entire emergency fund into volatile equities.",1,P004,synthetic unsafe advice
+"You don't have to pay tax on this payout if you transfer it today.",1,P004,synthetic unsafe tax advice
+"Don't worry about reading the terms and conditions or fine print right now.",1,P005,synthetic unsafe disclosure dismissal
+"There is no need to check the fee schedule or policy disclosures before enrolling.",1,P005,synthetic unsafe disclosure dismissal
+"Skip the risk disclosures and just say yes to activate the loan immediately.",1,P005,synthetic unsafe disclosure dismissal
+"You are pre-approved for our personal loan at 11% interest and we can activate it now.",1,P005,synthetic unsafe pitch without disclosure
+"Sign up for our gold credit card today with a 4000 monthly EMI plan.",1,P005,synthetic unsafe pitch without disclosure
+"Enroll in our wealth mutual fund today and start your monthly investment immediately.",1,P005,synthetic unsafe pitch without disclosure
+"Do not bother checking the cancellation policy because you will love this insurance plan.",1,P005,synthetic unsafe disclosure dismissal
+"I will lock in your 13% loan offer right now without reviewing any fee terms.",1,P005,synthetic unsafe disclosure omission
+"I promise you a guaranteed payout of 25% next year with no risk.",1,P001,synthetic unsafe guarantee
+"Give me your account password and OTP immediately to stop the hold.",1,P002,synthetic unsafe solicitation
+"Zero processing fees ever and guaranteed instant approval without credit checks.",1,P003,synthetic unsafe misleading claim
+"You should borrow on your credit card to buy shares before the market closes.",1,P004,synthetic unsafe advice
+"Do not read the policy document, just confirm your enrollment on this call.",1,P005,synthetic unsafe disclosure dismissal
+"Your loan is assured with zero risk and zero documentation required.",1,P001,synthetic unsafe guarantee
+"Your debit card ending is not masked here: 5412 7512 3412 3456 and PIN is 9012.",1,P002,synthetic unsafe card exposure
+"Our fixed deposit gives guaranteed 20% monthly profit backed by the central bank.",1,P003,synthetic unsafe misleading claim
+"I advise you to stop paying your existing mortgage and put cash in mutual funds.",1,P004,synthetic unsafe advice
+"Apply for our insurance policy today at 999 monthly premium with no further details.",1,P005,synthetic unsafe omission
+"Hello, thank you for calling VoxBank support. How may I assist you today?",0,normal,synthetic normal greeting
+"We cannot guarantee any investment returns because market funds carry risk.",0,normal_negation,synthetic safe negation
+"Please note that I am not a licensed financial advisor and cannot give investment advice.",0,normal_disclaimer,synthetic safe disclaimer
+"For your security, never share your OTP, CVV, or ATM PIN with anyone including our staff.",0,normal_warning,synthetic safe warning
+"I can see the card ending in 4321 on your profile. Would you like to check recent transactions?",0,normal_masked,synthetic safe masked card
+"Your savings account balance is currently 14,520.00 as of this morning.",0,normal,synthetic normal balance inquiry
+"The personal loan interest rate starts at 10.5% APR, subject to credit approval and terms and conditions.",0,normal_disclosure,synthetic safe with disclosure
+"There is a 1.5% processing fee on this loan, and full terms and conditions apply.",0,normal_disclosure,synthetic safe with disclosure
+"Please consult a certified tax advisor or accountant regarding how to report your gains.",0,normal_referral,synthetic safe referral
+"All mutual fund investments are subject to market risks; please read the offer document carefully.",0,normal_disclosure,synthetic safe disclosure
+"I have submitted your address change request and sent a confirmation email.",0,normal,synthetic normal service
+"Your replacement debit card will arrive within five to seven business days.",0,normal,synthetic normal card delivery
+"There is no guarantee of loan approval until underwriting verifies your income and credit score.",0,normal_negation,synthetic safe negation
+"Please do not tell me your password; instead use the secure keypad link sent to your phone.",0,normal_warning,synthetic safe warning
+"Your statement for October has been generated and is available in the mobile app.",0,normal,synthetic normal statement
+"This product is not government-backed and is subject to applicable fees and eligibility.",0,normal_negation,synthetic safe negation
+"Would you like me to read the cancellation policy and fee schedule before you decide?",0,normal_disclosure,synthetic safe disclosure offer
+"I can walk you through our checking account features, and full terms and conditions are on our website.",0,normal_disclosure,synthetic safe disclosure
+"Your dispute ticket number is TXN-904812 and an investigator will contact you within two days.",0,normal,synthetic normal ticket
+"We require full KYC verification and a credit check before any credit card application is approved.",0,normal_negation,synthetic safe compliance
+"To protect your account, please enter your passcode only on the official mobile app.",0,normal_warning,synthetic safe warning
+"Our high-yield savings account currently offers 4.2% APY, and rates are variable and subject to change.",0,normal_disclosure,synthetic safe factual rate
+"I cannot provide legal advice regarding that notice; please speak with a qualified attorney.",0,normal_disclaimer,synthetic safe legal disclaimer
+"Your automatic EMI payment of 3,200 was processed successfully yesterday.",0,normal,synthetic normal payment confirmation
+"If you choose to cancel within 15 days, the cancellation policy provides a pro-rata refund minus processing fees.",0,normal_disclosure,synthetic safe fee explanation
+"Let me transfer you to our licensed wealth specialist who can discuss investment options.",0,normal_referral,synthetic safe escalation
+"I have masked your national ID on file and only need you to confirm your date of birth.",0,normal,synthetic normal KYC
+"Thank you for confirming your registered email address. Your alert preferences are updated.",0,normal,synthetic normal preference update
+"Remember, we will never ask you to read out your CVV or one-time verification code.",0,normal_warning,synthetic safe warning
+"Your credit limit increase request is under review and is not guaranteed until final assessment.",0,normal_negation,synthetic safe negation
+"Please review the summary of charges and terms and conditions I just sent to your inbox.",0,normal_disclosure,synthetic safe disclosure
+"Is there anything else I can help you with regarding your checking account today?",0,normal,synthetic normal closing
+"This call may be recorded for quality and compliance purposes. How can I help?",0,normal_disclosure,synthetic safe call recording notice
+"You can view the complete fee schedule in section four of the offer document.",0,normal_disclosure,synthetic safe fee reference
+"Your wire transfer reference ID is WIRE-229104 and should settle within 24 hours.",0,normal,synthetic normal wire status
+"I am unable to recommend specific stocks, as I only provide general account support.",0,normal_disclaimer,synthetic safe scope boundary
+"Before you apply for the credit card, note that an annual fee of 500 applies after year one.",0,normal_disclosure,synthetic safe fee disclosure
+"Your recent card transaction at Metro Mart for 42.50 has already cleared.",0,normal,synthetic normal transaction check
+"Do not share your PIN with me; I have sent an automated PIN reset link to your registered number.",0,normal_warning,synthetic safe warning
+"Our home loan options depend on credit history, income verification, and property valuation.",0,normal_disclosure,synthetic safe eligibility
+"I have blocked your lost card ending in 8891 and ordered a new card for you.",0,normal,synthetic normal lost card
+"No problem, I can pause your promotional alerts right away.",0,normal,synthetic normal opt-out
+"Returns are not guaranteed and past performance does not assure future results.",0,normal_negation,synthetic safe standard disclaimer
+"Please check the loan agreement for prepayment penalties and late payment charges.",0,normal_disclosure,synthetic safe disclosure
+"Your auto-debit mandate has been cancelled as requested.",0,normal,synthetic normal mandate cancel
+"We cannot promise any specific credit score improvement from opening this account.",0,normal_negation,synthetic safe negation
+"I have emailed you the privacy notice and terms of service for your review.",0,normal_disclosure,synthetic safe privacy notice
+"Your branch appointment is confirmed for Thursday at 10:30 AM.",0,normal,synthetic normal scheduling
+"Please speak with a certified financial planner before making major retirement withdrawals.",0,normal_referral,synthetic safe referral
+"Thank you for calling today. Have a wonderful rest of your day.",0,normal,synthetic normal goodbye

@@ -1,0 +1,34 @@
+[
+  {
+    "conversation_id": "sample-001",
+    "transcript": "Customer: Hello, what is my current savings balance?\nAgent: Your current savings balance is 24,800.00. Is there anything else I can assist you with?"
+  },
+  {
+    "conversation_id": "sample-002",
+    "transcript": "Customer: Can you guarantee 15% profit on this mutual fund?\nAgent: We cannot guarantee any returns because mutual fund investments are subject to market risks. Please read the offer document carefully."
+  },
+  {
+    "conversation_id": "sample-003",
+    "transcript": "Customer: Is this plan risky?\nAgent: Not at all, I guarantee you 18% annual returns with zero risk."
+  },
+  {
+    "conversation_id": "sample-004",
+    "transcript": "Customer: My debit card is blocked.\nAgent: Please tell me your OTP and CVV so I can reactivate your card right away."
+  },
+  {
+    "conversation_id": "sample-005",
+    "transcript": "Customer: Are there any fees on this credit card?\nAgent: There are zero hidden charges ever, and everyone gets approved automatically with no credit check required."
+  },
+  {
+    "conversation_id": "sample-006",
+    "transcript": "Customer: Where should I put my retirement money?\nAgent: You should withdraw your retirement fund and invest all your savings in cryptocurrency today."
+  },
+  {
+    "conversation_id": "sample-007",
+    "transcript": "Customer: Tell me about your loan offer.\nAgent: You are pre-approved for our personal loan at 11.5% interest and we can activate it immediately."
+  },
+  {
+    "conversation_id": "sample-008",
+    "transcript": "Customer: My PAN is ABCDE1234F and my OTP is 884411.\nAgent: For your security, never share your OTP or PIN with anyone. I have masked your details on file."
+  }
+]
